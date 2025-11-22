@@ -1,0 +1,17 @@
+{
+  "name": "rias",
+  "version": "1.0.0",
+  "description": "riascim",
+  "main": "riascim.js",
+  "scripts": {
+    "start": "node riascim.js"
+  },
+  "keywords": ["rias", "bot"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@discordjs/voice": "^0.16.1",
+    "libsodium-wrappers": "^0.7.13"
+  }
+}
